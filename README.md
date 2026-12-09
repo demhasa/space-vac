@@ -1,7 +1,7 @@
 # Fshesa Kozmike – Space Vacuum Cleaner
 
 Një lojë 2D e krijuar në **Java** (Swing + Java 2D), pa asnjë bibliotekë të jashtme.
-**Autori:** Agim Demhasaj · Kolegji AAB
+**Autoret:** Agim Demhasaj | Elvion Hakaj · Kolegji AAB
 
 Orbita e Tokës është mbushur me mbeturina. Ti drejton anijen-fshesë që i thith para se të godasin satelitët.
 
